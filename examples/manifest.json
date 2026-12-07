@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "batch_id": "cpp-codegen-round-1",
+  "keys": [
+    {
+      "key": "codegen/version-header",
+      "files": [
+        {
+          "path": "include/version.h",
+          "source": "data/version.h"
+        }
+      ]
+    },
+    {
+      "key": "codegen/build-description",
+      "files": [
+        {
+          "path": "build-description.json",
+          "source": "data/build-description.json"
+        }
+      ]
+    }
+  ]
+}

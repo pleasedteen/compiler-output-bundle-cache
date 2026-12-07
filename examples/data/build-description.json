@@ -1,0 +1,7 @@
+{
+  "round": 1,
+  "generator": "example-codegen",
+  "header": "include/version.h",
+  "compile_definitions": ["CODEGEN_ROUND=1", "CODEGEN_VERSION=\"1.0.0\""],
+  "outputs": ["include/version.h", "build-description.json"]
+}

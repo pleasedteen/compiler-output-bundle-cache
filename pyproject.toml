@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artifact-cache"
+version = "1.0.0"
+description = "Process-safe local persistent artifact cache for independent C++ builds"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Artifact Cache Example" }]
+keywords = ["cpp", "build", "cache", "artifact", "codegen"]
+
+[project.scripts]
+artifact-cache = "artifact_cache.cli:main"
+
+[tool.setuptools]
+packages = ["artifact_cache"]
